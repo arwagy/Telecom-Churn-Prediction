@@ -107,4 +107,4 @@ The main goal of this project is to follow a structured Machine Learning workflo
 
 ---
 
-**Note:** This project was developed for learning and practical application of Machine Learning concepts.
+**Note:** This is an initial practice project developed to gain hands-on experience with Machine Learning. The model performance is not optimal and can be improved further.
