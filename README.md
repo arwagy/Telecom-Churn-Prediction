@@ -87,13 +87,13 @@ Telecom-Churn-Prediction/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com
 ```
 
 2. Install the required libraries:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements_telecom.txt
 ```
 
 3. Open the notebook using Jupyter Notebook or Google Colab.
